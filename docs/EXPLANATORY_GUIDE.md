@@ -1,21 +1,19 @@
-[<- Back to Home](../README.md) | [Next: Issues and Improvements ->](./ERRORS_AND_IMPROVEMENTS.md)
+[<- Back to Home](../README.md) | [Next: Issues and Improvements](./ERRORS_AND_IMPROVEMENTS.md)
 
-# Explanatory Guide: `shielded-mode`
+# Explanatory Guide: shielded-mode
 
-Practical guide to high-fidelity prompt architecture, using [`prompts/technical/shielded-mode.md`](../prompts/technical/shielded-mode.md), and Human-in-the-Loop (`HITL`).
+Operational guide for applying prompts/technical/shielded-mode.md in AI chat sessions and Skill definitions under deterministic fail-closed governance.
 
-## 1. High-Fidelity Design Principles
-- **Clear Role Assignment:** Explicit definition of assistant identity, scope, and limits.
-- **Structured Context & Rules:** Strict source grounding, zero external assumptions, and integrity filtering.
-- **Strict Output Format:** Predictable output with processing summary, processed result, and audit log.
-- **Edge-Case Handling:** Explicit refusal when context is missing or contradictory, without inventing data.
+## 1. Operational Workflow
+1. Load the instruction block from prompts/technical/shielded-mode.md as the active System Prompt or Skill specification.
+2. Populate [INSERT TEXT OR DATA HERE] exclusively with verified user-provided context.
+3. Preserve all other literal bracketed markers ([...]) inside the input untouched unless explicitly instructed to replace them with verified data.
+4. Inspect ## Processing Summary, ## Processed Result, and ## Validation Log before taking any downstream action.
 
-## 2. How to Use Locally
-1. Copy the **System Prompt** block from [`prompts/technical/shielded-mode.md`](../prompts/technical/shielded-mode.md).
-2. Replace bracketed placeholders (`[...]`), including `[INSERT TEXT OR DATA HERE]`, with your real input.
-3. Paste at the start of a chat session or configure inside a *Skill* definition.
-4. Review the output, source status, and validation log under **HITL** supervision.
+## 2. Fail-Closed Rules in Practice
+- Missing Data: Transformation halts; Source Status is set to INCOMPLETE, Confidence Level to BLOCKED, and "INFORMATION NOT AVAILABLE IN THE PROVIDED CONTEXT" is emitted inside ## Processed Result.
+- Contradictions: Transformation halts; Source Status is set to CONTRADICTORY, Confidence Level to BLOCKED, and conflicting statements are listed inside ## Processed Result without inventing a resolution.
+- HITL Lifecycle: Every response starts in PENDING HUMAN VALIDATION as a non-executable draft and transitions to APPROVED or REJECTED only after explicit human review.
 
 ---
-[<- Back to Home](../README.md) | [Next: Issues and Improvements ->](./ERRORS_AND_IMPROVEMENTS.md)
-
+[<- Back to Home](../README.md) | [Next: Issues and Improvements](./ERRORS_AND_IMPROVEMENTS.md)
