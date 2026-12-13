@@ -13,7 +13,7 @@ Technical portfolio and documentation collection for designing *System Prompts* 
 
 ## Author and Contact
 **Cris Díaz** (@Cris-Diaz-EP)
-- GitHub: [https://github.com/Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
+
 - Email: azimut.protocol@proton.me
 
 Copyright (c) 2026 Cris Díaz. **All rights reserved.** See [LICENSE](LICENSE).
