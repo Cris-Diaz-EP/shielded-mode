@@ -12,10 +12,9 @@ Technical portfolio and documentation collection for designing *System Prompts* 
 - Does not replace technical controls or mandatory **HITL** validation before acting on outputs.
 
 ## Author and Contact
-**Cristian Felipe González Díaz** (@Cris-Diaz-EP)
+**Cris Díaz** (@Cris-Diaz-EP)
 - GitHub: [https://github.com/Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
-- LinkedIn: [https://www.linkedin.com/in/cristian-gonzalez-diaz-azimut/](https://www.linkedin.com/in/cristian-gonzalez-diaz-azimut/)
 - Email: azimut.protocol@proton.me
 
-Copyright (c) 2026 Cristian Felipe González Díaz. **All rights reserved.** See [LICENSE](LICENSE).
+Copyright (c) 2026 Cris Díaz. **All rights reserved.** See [LICENSE](LICENSE).
 

@@ -10,4 +10,3 @@
 
 ## Author
 - **GitHub:** [@Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
-- **LinkedIn:** [Cristian Felipe González Díaz](https://www.linkedin.com/in/cristian-gonzalez-diaz-azimut/)
