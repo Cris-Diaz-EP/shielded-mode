@@ -1,32 +1,32 @@
-# Shielded Mode - High-Fidelity System Prompts and Skills (中文)
+# Shielded Mode - 高保真系统提示词与技能规范
 
 [English](README.md) | [Espanol](README.es.md) | **中文**
 
-Technical specification and documentation collection for designing auditable System Prompts and Skills for AI assistants, enforcing strict grounding, zero external assumptions, literal placeholder preservation ([...]), and mandatory Human-in-the-Loop (HITL) validation.
+用于设计可审计 AI 系统提示词与技能的技术规范与文档集合，强制执行严格源数据锚定、零外部假设、原样保留 [...] 占位符以及强制人类在环 (HITL) 验证。
 
-## Core Specifications (中文)
+## 核心规范文件
 - System Prompt / Skill Template: prompts/technical/shielded-mode.md
-- Architecture and Pipeline: ARCHITECTURE.md - Design principles, fail-closed flow, and repository layout.
-- Usage Guide: USAGE_GUIDE.md - Step-by-step instructions for chat sessions and Skill definitions.
-- Security Policy: SECURITY.md - Threat model, defensive controls, and vulnerability reporting.
+- Architecture & Pipeline: ARCHITECTURE.md - Fail-closed architecture, vocabulary, and layout.
+- Usage Guide: USAGE_GUIDE.md - Chat and Skill workflow under HITL review.
+- Security Policy: SECURITY.md - Threat model, defensive controls, and reporting.
 
-## Documentation (in order)
+## 文档目录（按阅读顺序）
 1. Explanatory Guide: docs/EXPLANATORY_GUIDE.md
 2. Issues and Improvements: docs/ERRORS_AND_IMPROVEMENTS.md
 3. Tests and Measurements: docs/TESTS_AND_MEASUREMENTS.md
 
-## Quick Start
-1. Clone the repository: git clone https://github.com/Cris-Diaz-EP/shielded-mode.git
-2. Copy the instruction block from prompts/technical/shielded-mode.md.
-3. Populate [INSERT TEXT OR DATA HERE] with verified context while keeping other [...] markers intact unless explicitly instructed.
-4. Review the output, source status, and validation log under HITL approval (PENDING HUMAN VALIDATION) before acting on any result.
+## 快速开始
+1. Clone: git clone https://github.com/Cris-Diaz-EP/shielded-mode.git
+2. Copy instructions from prompts/technical/shielded-mode.md.
+3. Fill [INSERT TEXT OR DATA HERE] with verified data; keep [...] markers intact.
+4. Validate output, source status, and log under HITL (PENDING HUMAN VALIDATION).
 
-## Scope and Governance Boundaries
-- Provides deterministic prompt templates and governance rules; no executable runtime or automated test binary is included.
-- Does not replace technical access controls or mandatory HITL review before modifying files, executing commands, or publishing outputs.
+## 适用范围与治理边界
+- Provides deterministic prompt templates and governance rules; no runtime or test binary.
+- Does not replace access controls or mandatory HITL review before changes or push.
 
-## Author and Contact
-Cris Diaz (@Cris-Diaz-EP)
+## 作者与联系方式
+Cris Diaz (Cris-Diaz-EP)
 - Direct contact: azimut.protocol@proton.me
 
-Copyright (c) 2026 Cris Diaz. All rights reserved. See LICENSE.
+Copyright (c) 2026 Cris Diaz. 保留所有权利 (All rights reserved). See LICENSE.
